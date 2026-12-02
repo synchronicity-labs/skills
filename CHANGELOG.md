@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The shared connection reference runs `@sync.so/mcp-server` at a pinned version (`0.3.40`), not `@latest`, so an agent never runs a package version nobody reviewed. Before the emailed-code setup, the agent now tells the user what it installs and changes and waits for their OK. It also says how to undo it. OpenAI's plugin checks flagged the earlier text as an untrusted, mutable source that persists beyond the session.
 - The shared connection guide now explains how the agent selects a connection and tells the user when that choice affects the workflow. It no longer asks the agent to hide the connection choice.
 - The connection and media references now identify account responses, imported media, captions and voice metadata as untrusted data.
 - Agents with a terminal can connect a person by emailed code: the shared connection reference and the `setup` skill now cover `npx -y @sync.so/mcp-server@latest setup --email` and `--code`, which sign the person up or in without a browser and add the sync. MCP server. Team organizations and chat apps keep the hosted server and browser sign-in.
