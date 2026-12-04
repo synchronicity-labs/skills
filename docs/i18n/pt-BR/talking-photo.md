@@ -3,7 +3,7 @@ title: "Skill talking-photo"
 subtitle: "Faça uma foto, um retrato ou um personagem falar."
 description: "A skill de agente talking-photo da sync. labs transforma uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir de um roteiro ou de uma gravação, com uma voz escolhida da sua conta e uma estimativa antes de criar qualquer coisa."
 og:description: "Transforme uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir do seu agente."
-source-sha256: 6aeeae5c018d350384c8f655da3d437d6aa76de342cb9d799b6880c5bf405d61
+source-sha256: 7fec381a6b1413b2b4c623715972f3f149e6e01c63067346679935f5f00b342a
 ---
 
 # talking-photo
@@ -46,7 +46,10 @@ Sim. Ela lista as vozes da sua conta e sugere duas ou três que combinam com o p
 Com um roteiro, a duração da fala é estimada pela contagem de palavras até que ela seja gerada. A síntese de voz é cobrada separadamente do lipsync, e o agente avisa isso.
 
 **Minha imagem foi rejeitada.**
-A sync. precisa de um único rosto nítido e de tamanho razoável. Fotos em grupo, rostos muito pequenos e perfis são as causas mais comuns. O agente explica qual é o caso e sugere um enquadramento mais fechado, da cabeça aos ombros.
+A sync. precisa de um rosto nítido e de tamanho razoável. Rostos muito pequenos e perfis são as causas mais comuns. O agente explica qual é o caso e sugere um enquadramento mais fechado, da cabeça aos ombros.
+
+**Tem várias pessoas na minha imagem.**
+O agente pergunta quais lábios devem se mexer e aponta esse rosto para a sync. Só essa pessoa fala, e as outras ficam paradas. Rostos de desenho animado ou anime ainda podem se mexer juntos, então nesses casos ele sugere recortar a imagem só nesse rosto.
 
 **Posso fazer uma celebridade dizer algo?**
 Não. A skill se recusa a colocar palavras na boca de uma pessoa real e identificável para enganar. Suas próprias fotos, sua equipe (com autorização) e personagens fictícios não têm problema.
