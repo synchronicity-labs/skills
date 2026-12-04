@@ -45,7 +45,10 @@ Yes. It lists the voices on your account and suggests two or three that fit the 
 For a script, the length of the speech is estimated from the word count until it's spoken. Speech synthesis is billed separately from the lipsync, and the agent says so.
 
 **My picture was rejected.**
-sync. needs one clear face at a reasonable size. Group photos, tiny faces and side profiles are the usual causes. The agent explains which, and suggests a tighter head-and-shoulders crop.
+sync. needs a clear face at a reasonable size. Tiny faces and side profiles are the usual causes. The agent explains which, and suggests a tighter head-and-shoulders crop.
+
+**There are several people in my picture.**
+The agent asks whose lips should move and points sync. at that face. Only that person talks, and the others stay still. Cartoon or anime faces can still move together, so for those it suggests cropping to the one face.
 
 **Can I make a celebrity say something?**
 No. The skill declines to put words in a real, identifiable person's mouth to deceive. Your own photos, your team (with their OK) and fictional characters are fine.

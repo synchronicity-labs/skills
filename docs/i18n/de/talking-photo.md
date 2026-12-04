@@ -3,7 +3,7 @@ title: "talking-photo-Skill"
 subtitle: "Lass ein Foto, ein Porträt oder eine Figur sprechen."
 description: "Der talking-photo-Skill von sync. labs macht aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video, aus einem Skript oder einer Aufnahme, mit einer Stimme aus deinem Konto und einer Kostenschätzung, bevor etwas erstellt wird."
 og:description: "Mach aus deinem Agenten aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video."
-source-sha256: 6aeeae5c018d350384c8f655da3d437d6aa76de342cb9d799b6880c5bf405d61
+source-sha256: 7fec381a6b1413b2b4c623715972f3f149e6e01c63067346679935f5f00b342a
 ---
 
 # talking-photo
@@ -46,7 +46,10 @@ Ja. Er listet die Stimmen in deinem Konto auf und schlägt zwei oder drei vor, d
 Bei einem Skript wird die Länge der Sprache anhand der Wortanzahl geschätzt, bis sie gesprochen ist. Die Sprachsynthese wird getrennt vom Lipsync abgerechnet, und der Agent weist darauf hin.
 
 **Mein Bild wurde abgelehnt.**
-sync. braucht ein einzelnes, klares Gesicht in angemessener Größe. Gruppenfotos, winzige Gesichter und Profilansichten sind die üblichen Ursachen. Der Agent erklärt, woran es liegt, und schlägt einen engeren Ausschnitt mit Kopf und Schultern vor.
+sync. braucht ein klares Gesicht in angemessener Größe. Winzige Gesichter und Profilansichten sind die üblichen Ursachen. Der Agent erklärt, woran es liegt, und schlägt einen engeren Ausschnitt mit Kopf und Schultern vor.
+
+**Auf meinem Bild sind mehrere Personen.**
+Der Agent fragt dich, wessen Lippen sich bewegen sollen, und zeigt sync. dieses Gesicht. Nur diese Person spricht, die anderen bleiben still. Cartoon- oder Anime-Gesichter können sich trotzdem gemeinsam bewegen, deshalb schlägt er dafür vor, das Bild auf dieses eine Gesicht zuzuschneiden.
 
 **Kann ich einen Promi etwas sagen lassen?**
 Nein. Der Skill lehnt es ab, einer echten, identifizierbaren Person zur Täuschung Worte in den Mund zu legen. Deine eigenen Fotos, dein Team (mit Einverständnis) und fiktive Figuren sind kein Problem.
