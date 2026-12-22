@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `translate-and-dub` lets people hear and pick the dubbed voice on a slider before dubbing, with `dubbing_choose-voice` in apps that show cards.
 - `translate-and-dub` can change how closely a dub follows the original voice and accent, with `cloningStrength` on `dubbing_create` when it's listed. The API reference and `sync-api` document the same field in `dubParams`.
 - `setup` asks for a video, a social link or a photo to start with, instead of listing eight things to try, and offers a sample video to people with nothing ready.
 - `talking-photo` and `setup` no longer offer to draw a picture or character. An image made in a chat app can't be sent to sync. until the user downloads it and attaches it.

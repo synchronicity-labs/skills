@@ -3162,6 +3162,367 @@
    }
   },
   {
+   "name": "dubbing_choose-voice",
+   "title": "choose how a dubbed voice sounds",
+   "description": "Show the user a slider, as a card in the chat, for how much of the original voice and accent a dub keeps, where they can hear a 10-second preview of each setting and pick one. Use it before dubbing when the user asks about the accent, asks for a voice closer to or further from their own, or wants to hear the voice first. Not for an ordinary dub request, and not when they gave a number: pass that as cloningStrength to dubbing_create. After this call, tell the user to pick in the card and stop. The card sends their choice as their next message; quote and create the dub with that cloningStrength and the project it names. Read-only: this call makes and costs nothing. The card shows the price of a preview before the user asks for one.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "videoAssetId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The saved VIDEO asset to dub, such as one from assets_create or assets_list."
+     },
+     "targetLang": {
+      "type": "string",
+      "enum": [
+       "af",
+       "ak",
+       "sq",
+       "am",
+       "ar",
+       "ar-EG",
+       "hy",
+       "as",
+       "az",
+       "eu",
+       "be",
+       "bs",
+       "bg",
+       "my",
+       "yue",
+       "ca",
+       "ceb",
+       "zh",
+       "zh-TW",
+       "hr",
+       "cs",
+       "da",
+       "dgo",
+       "nl",
+       "en",
+       "en-AU",
+       "en-CA",
+       "en-GB",
+       "en-US",
+       "et",
+       "fil",
+       "fi",
+       "fr",
+       "fr-CA",
+       "fr-FR",
+       "gl",
+       "ka",
+       "de",
+       "el",
+       "gu",
+       "ha",
+       "he",
+       "hi",
+       "hu",
+       "is",
+       "id",
+       "it",
+       "ja",
+       "jv",
+       "kn",
+       "kk",
+       "ki",
+       "rw",
+       "rn",
+       "ko",
+       "ky",
+       "lv",
+       "lt",
+       "lg",
+       "mk",
+       "ms",
+       "ml",
+       "cmn",
+       "mr",
+       "mn",
+       "ne",
+       "no",
+       "fa",
+       "pl",
+       "pt",
+       "pt-BR",
+       "pt-PT",
+       "pa",
+       "ro",
+       "ru",
+       "nso",
+       "st",
+       "sd",
+       "sk",
+       "sl",
+       "es",
+       "es-AR",
+       "es-CL",
+       "es-ES",
+       "es-MX",
+       "su",
+       "sw",
+       "ss",
+       "sv",
+       "tg",
+       "ta",
+       "te",
+       "th",
+       "bo",
+       "ts",
+       "tn",
+       "tr",
+       "uk",
+       "ur",
+       "ug",
+       "uz",
+       "ve",
+       "vi",
+       "war",
+       "cy",
+       "wo",
+       "yo",
+       "zu",
+       "doi",
+       "tl"
+      ],
+      "description": "Language code to dub into, from dubbing_get-options targetLanguages."
+     },
+     "sourceLang": {
+      "description": "Spoken language of the video, only when the user named it. Shown on the card.",
+      "type": "string"
+     },
+     "projectId": {
+      "description": "The project for this request, when it has one; pass projectIntent=explicit with it. Otherwise the first preview starts a new project.",
+      "type": "string",
+      "format": "uuid"
+     },
+     "organizationId": {
+      "description": "Run only this call in another of the user’s Sync organizations, by id from organizations_list, when the user asks for it (for example “generate this in the Acme org”). The session keeps its organization; pass the same organizationId when you read the ids this call returns. Omit to use the session’s organization.",
+      "type": "string",
+      "format": "uuid"
+     }
+    },
+    "required": [
+     "videoAssetId",
+     "targetLang"
+    ],
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "type": "object",
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "choiceId": {
+        "type": "string",
+        "description": "Made new by each call. The card derives the key of each preview from it."
+       },
+       "videoAssetId": {
+        "type": "string"
+       },
+       "projectId": {
+        "type": "string"
+       },
+       "targetLang": {
+        "type": "string"
+       },
+       "sourceLang": {
+        "type": "string"
+       },
+       "strength": {
+        "type": "object",
+        "properties": {
+         "min": {
+          "type": "number"
+         },
+         "max": {
+          "type": "number"
+         },
+         "default": {
+          "type": "number"
+         }
+        },
+        "required": [
+         "min",
+         "max",
+         "default"
+        ],
+        "additionalProperties": false
+       },
+       "preview": {
+        "type": "object",
+        "properties": {
+         "seconds": {
+          "type": "number"
+         },
+         "price": {
+          "description": "What one preview costs.",
+          "type": "object",
+          "properties": {
+           "billing": {
+            "type": "string",
+            "enum": [
+             "sync_credits",
+             "sync_usd",
+             "included",
+             "external"
+            ]
+           },
+           "estimatedGenerationCost": {
+            "anyOf": [
+             {
+              "type": "number",
+              "minimum": 0
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "estimatedCredits": {
+            "anyOf": [
+             {
+              "type": "number",
+              "minimum": 0
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "freeAccentPreview": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "billing",
+           "estimatedGenerationCost",
+           "estimatedCredits"
+          ],
+          "additionalProperties": false
+         },
+         "unavailable": {
+          "description": "Why no preview can be made.",
+          "type": "string"
+         }
+        },
+        "required": [
+         "seconds"
+        ],
+        "additionalProperties": false
+       },
+       "organization": {
+        "description": "The Sync organization this call ran in.",
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "format": "uuid"
+         },
+         "name": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "required": [
+         "id",
+         "name"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "required": [
+       "choiceId",
+       "videoAssetId",
+       "targetLang",
+       "strength",
+       "preview"
+      ],
+      "additionalProperties": false
+     },
+     {
+      "type": "object",
+      "properties": {
+       "error": {
+        "type": "object",
+        "properties": {
+         "message": {
+          "type": "string"
+         },
+         "status": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+         },
+         "code": {
+          "type": "string"
+         },
+         "retryable": {
+          "type": "boolean"
+         },
+         "retryAfterMs": {
+          "type": "number"
+         },
+         "generationId": {
+          "type": "string"
+         },
+         "importJobId": {
+          "type": "string",
+          "format": "uuid"
+         },
+         "importStatus": {
+          "type": "string",
+          "enum": [
+           "queued",
+           "downloading",
+           "processing",
+           "completed",
+           "failed"
+          ]
+         },
+         "progress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+         }
+        },
+        "required": [
+         "message"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "required": [
+       "error"
+      ],
+      "additionalProperties": false
+     }
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   },
+   "_meta": {
+    "ui": {
+     "resourceUri": "ui://sync/card-voice-match-v1.html"
+    },
+    "securitySchemes": [
+     {
+      "type": "oauth2",
+      "scopes": []
+     }
+    ]
+   }
+  },
+  {
    "name": "dubbing_get-options",
    "title": "translation options",
    "description": "Read the source and target languages supported by the current translation API. Does not create a generation or estimate pricing.",
