@@ -3,7 +3,7 @@ title: "Skill translate-and-dub"
 subtitle: "Dobla un vídeo a otros idiomas con los labios sincronizados."
 description: "La skill de agente translate-and-dub de sync. labs traduce la locución de un vídeo a otros idiomas y vuelve a sincronizar los labios de quien habla, a partir de un archivo local, una URL o un enlace de YouTube, TikTok, Instagram o Facebook."
 og:description: "Dobla un vídeo a otros idiomas con los labios sincronizados desde tu agente, con una estimación por idioma antes de empezar."
-source-sha256: 51203f6bed184edf388c1777ed898033256dd48d9033b2f9fda4dda8e908a6ec
+source-sha256: 9ea21537601df22e0c3d3b97c6226d6900c74c013c77044e2a25309c3e7462eb
 ---
 
 # translate-and-dub
@@ -47,7 +47,7 @@ Por la duración del vídeo original, una vez por idioma. La estimación muestra
 El agente te propone doblar la parte que cabe, por ejemplo los primeros segundos, sin volver a subir el vídeo. Si tu cuota gratuita la cubre, no te pregunta por el coste.
 
 **El doblaje conserva demasiado mi acento o no se parece lo suficiente a mi voz.**
-Dile al agente en qué sentido quieres cambiarlo. Ajusta cuánto se parece la voz a la tuya y vuelve a doblar ese idioma, como un trabajo nuevo con su propia estimación. Una voz más parecida también puede conservar más tu acento.
+Dile al agente en qué sentido quieres cambiarlo. Ajusta cuánto se parece la voz a la tuya y vuelve a doblar ese idioma, como un trabajo nuevo con su propia estimación. Una voz más parecida también puede conservar más tu acento. En las aplicaciones que muestran tarjetas, el agente puede darte un control deslizante para escuchar una muestra breve de cada ajuste antes de doblar.
 
 **¿Se traduce el texto que aparece en pantalla?**
 No. Los títulos, los subtítulos incrustados y los logotipos se quedan como están. Solo cambia la locución.
