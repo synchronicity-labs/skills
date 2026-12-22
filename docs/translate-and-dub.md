@@ -45,6 +45,9 @@ By the length of the source video, once per language. The quote shows the breakd
 **My video is longer than my plan allows.**
 The agent offers to dub the part that fits, such as the first seconds, without a new upload. If your free allowance covers it, it doesn't ask about cost.
 
+**The dub keeps too much of my accent, or doesn't sound enough like me.**
+Tell the agent which way to go. It changes how closely the voice follows yours and dubs that language again, as a new job with its own quote. A closer match can also keep more of your accent.
+
 **Is on-screen text translated?**
 No. Titles, captions and logos stay as they are. Only the speech changes.
 

@@ -3,7 +3,7 @@ title: "Skill translate-and-dub"
 subtitle: "Doublez une vidéo dans d'autres langues avec des lèvres synchronisées."
 description: "Le skill d'agent translate-and-dub de sync. labs traduit la parole d'une vidéo dans d'autres langues et resynchronise les lèvres de la personne qui parle, à partir d'un fichier local, d'une URL ou d'un lien YouTube, TikTok, Instagram ou Facebook."
 og:description: "Doublez une vidéo dans d'autres langues avec des lèvres synchronisées depuis votre agent, avec d'abord une estimation par langue."
-source-sha256: 665dfef51758d1c33d2c329ddb3ed6965daaef21857f758cfa113d17daadbf72
+source-sha256: 51203f6bed184edf388c1777ed898033256dd48d9033b2f9fda4dda8e908a6ec
 ---
 
 # translate-and-dub
@@ -45,6 +45,9 @@ Selon la durée de la vidéo source, une fois par langue. L'estimation détaille
 
 **Ma vidéo est plus longue que ce que permet mon forfait.**
 L'agent vous propose de doubler la partie qui convient, par exemple les premières secondes, sans nouvel import. Si votre quota gratuit la couvre, il ne vous interroge pas sur le coût.
+
+**Le doublage garde trop mon accent, ou ne ressemble pas assez à ma voix.**
+Dites à l'agent dans quel sens aller. Il règle à quel point la voix ressemble à la vôtre et double à nouveau cette langue, comme un nouveau travail avec sa propre estimation. Une voix plus ressemblante peut aussi garder davantage votre accent.
 
 **Le texte à l'écran est-il traduit ?**
 Non. Les titres, les sous-titres incrustés et les logos restent tels quels. Seule la parole change.

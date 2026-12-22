@@ -3,7 +3,7 @@ title: "translate-and-dub-Skill"
 subtitle: "Synchronisiere ein Video in andere Sprachen, mit passenden Lippenbewegungen."
 description: "Der translate-and-dub-Skill von sync. labs übersetzt die Sprache in einem Video in andere Sprachen und passt die Lippen der sprechenden Person neu an, aus einer lokalen Datei, einer URL oder einem Link zu YouTube, TikTok, Instagram oder Facebook."
 og:description: "Synchronisiere aus deinem Agenten ein Video in andere Sprachen, mit passenden Lippenbewegungen und vorab einer Kostenschätzung pro Sprache."
-source-sha256: 665dfef51758d1c33d2c329ddb3ed6965daaef21857f758cfa113d17daadbf72
+source-sha256: 51203f6bed184edf388c1777ed898033256dd48d9033b2f9fda4dda8e908a6ec
 ---
 
 # translate-and-dub
@@ -45,6 +45,9 @@ Nach der Länge des Quellvideos, einmal pro Sprache. Die Kostenschätzung zeigt 
 
 **Mein Video ist länger, als mein Tarif erlaubt.**
 Der Agent bietet an, den passenden Teil zu synchronisieren, zum Beispiel die ersten Sekunden, ohne erneuten Upload. Wenn dein kostenloses Kontingent ihn abdeckt, fragt er nicht nach den Kosten.
+
+**Die Synchronisation behält zu viel von meinem Akzent oder klingt nicht genug nach mir.**
+Sag dem Agenten, in welche Richtung es gehen soll. Er passt an, wie nah die Stimme an deiner ist, und synchronisiert diese Sprache noch einmal, als neuen Auftrag mit eigener Kostenschätzung. Eine ähnlichere Stimme kann auch mehr von deinem Akzent behalten.
 
 **Wird Text im Bild übersetzt?**
 Nein. Titel, Untertitel im Bild und Logos bleiben, wie sie sind. Nur die Sprache ändert sich.
