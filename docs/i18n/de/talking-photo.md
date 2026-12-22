@@ -3,7 +3,7 @@ title: "talking-photo-Skill"
 subtitle: "Lass ein Foto, ein Porträt oder eine Figur sprechen."
 description: "Der talking-photo-Skill von sync. labs macht aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video, aus einem Skript oder einer Aufnahme, mit einer Stimme aus deinem Konto und einer Kostenschätzung, bevor etwas erstellt wird."
 og:description: "Mach aus deinem Agenten aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video."
-source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
+source-sha256: 2b357486dbe4fc2453ee199db801bac6d336a92480770e23c87b8cc873e6a3a2
 ---
 
 # talking-photo
@@ -28,7 +28,7 @@ Wenn du noch kein Bild hast und dein Agent Bilder erzeugen kann, bietet er an, e
 ## Probier es aus
 
 - „Lass das Porträtfoto unserer CEO sagen: Willkommen bei Acme, schön, dass du da bist“
-- „Erstelle eine freundliche Cartoon-Barista und lass sie Guten Morgen sagen“
+- „Lass dieses Foto von meinem Opa sagen: Alles Gute zum Geburtstag, Emma“
 - „Lass ./portrait.png sagen, was in ./greeting.mp3 ist“
 
 ## Was du brauchst

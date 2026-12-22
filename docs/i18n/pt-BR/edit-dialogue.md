@@ -3,7 +3,7 @@ title: "Skill edit-dialogue"
 subtitle: "Mude ou remova algumas palavras faladas na própria voz de quem fala."
 description: "A skill de agente edit-dialogue da sync. labs corrige algumas palavras faladas em um vídeo com um único falante sem regravar: ela transcreve, gera uma prévia das novas palavras na própria voz de quem fala e depois ressincroniza os lábios só naquele trecho."
 og:description: "Corrija um preço, nome, data ou palavra errada em um vídeo, na própria voz de quem fala, sem regravar."
-source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
+source-sha256: ced2b7f2bb2cb6f82dcaa275f67e5013c47cb4e4ac7ec6be383a58a657a8df5d
 ---
 
 # edit-dialogue
@@ -39,6 +39,9 @@ A `edit-dialogue` corrige algumas palavras faladas em um vídeo sem regravar. El
 
 **Por que ela me mostra a transcrição?**
 Para que vocês dois apontem para as mesmas palavras. Cada mudança e cada remoção fica ligada a uma palavra da transcrição, o que mantém a edição exata.
+
+**Quanto posso cortar?**
+Até cerca de 3,5 segundos de fala em um mesmo ponto, e menos em um vídeo curto. As imagens permanecem, então o agente disfarça o corte fechando o intervalo. Para um trecho mais longo, use um editor de vídeo.
 
 **A prévia custa dinheiro?**
 Pode custar. A prévia clona a voz de quem fala e sintetiza as novas palavras, então o agente menciona isso ao confirmar as edições. O vídeo final tem uma estimativa separada antes de ser criado.

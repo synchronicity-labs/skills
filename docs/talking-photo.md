@@ -27,7 +27,7 @@ If you don't have a picture yet and your agent can generate images, it offers to
 ## Try
 
 - "Make our CEO headshot say: welcome to Acme, we're glad you're here"
-- "Create a friendly cartoon barista and make her say good morning"
+- "Make this photo of my grandad say happy birthday, Emma"
 - "Make ./portrait.png say what's in ./greeting.mp3"
 
 ## What you need

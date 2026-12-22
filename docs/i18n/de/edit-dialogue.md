@@ -3,7 +3,7 @@ title: "edit-dialogue-Skill"
 subtitle: "Ändere oder entferne einzelne gesprochene Wörter in der eigenen Stimme der sprechenden Person."
 description: "Der edit-dialogue-Skill von sync. labs korrigiert einzelne gesprochene Wörter in einem Video mit einer sprechenden Person ohne Nachdreh: Er transkribiert, spielt dir die neuen Wörter als Vorschau in der eigenen Stimme der Person vor und passt dann nur an dieser Stelle die Lippen neu an."
 og:description: "Korrigiere einen falschen Preis, Namen, ein Datum oder ein Wort in einem Video, in der eigenen Stimme der sprechenden Person, ohne Nachdreh."
-source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
+source-sha256: ced2b7f2bb2cb6f82dcaa275f67e5013c47cb4e4ac7ec6be383a58a657a8df5d
 ---
 
 # edit-dialogue
@@ -39,6 +39,9 @@ source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
 
 **Warum zeigt er mir das Transkript?**
 Damit ihr beide auf dieselben Wörter zeigen könnt. Jede Änderung und jede Entfernung ist an ein Wort im Transkript gebunden, so bleibt die Bearbeitung exakt.
+
+**Wie viel kann ich herausschneiden?**
+Bis zu etwa 3,5 Sekunden Sprache an einer Stelle, in einem kurzen Video weniger. Das Bildmaterial bleibt, deshalb kaschiert der Agent den Schnitt, indem er die Lücke schließt. Für eine längere Passage nimm ein Videoschnittprogramm.
 
 **Kostet die Vorschau Geld?**
 Das kann sein. Die Vorschau klont die Stimme der sprechenden Person und erzeugt die neuen Wörter, deshalb erwähnt der Agent das, wenn er die Änderungen bestätigt. Für das fertige Video gibt es eine separate Kostenschätzung, bevor es erstellt wird.

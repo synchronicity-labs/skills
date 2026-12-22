@@ -35,7 +35,7 @@
       "name": "talking-photo",
       "displayName": "Make a photo talk",
       "summary": "Turn a portrait or character into a talking video",
-      "description": "Make a still image talk with sync. labs (sync.so). Turns a photo, portrait, headshot, or an illustrated or AI-generated character with a human-like face into a lip-synced video from a typed script (sync. voices it) or the user's own audio. Use for \"make this photo talk\", \"make this picture say…\", talking avatars, talking headshots, animating a portrait or character with speech, or image-to-video with dialogue, including when the user has no picture yet and wants one made first. Not for moving video footage (lipsync or ai-video-to-talking), translation (translate-and-dub) or changing words in an existing video (edit-dialogue).",
+      "description": "Make a still image talk with sync. labs (sync.so). Turns a photo, portrait, headshot, or an illustrated or AI-generated character with a human-like face into a lip-synced video from a typed script (sync. voices it) or the user's own audio. Use for \"make this photo talk\", \"make this picture say…\", talking avatars, talking headshots, animating a portrait or character with speech, or image-to-video with dialogue. Not for moving video footage (lipsync or ai-video-to-talking), translation (translate-and-dub) or changing words in an existing video (edit-dialogue).",
       "guideUrl": "https://sync.so/docs/plugins-and-extensions/agent-skills/talking-photo",
       "sourceUrl": "https://github.com/synchronicity-labs/skills/tree/main/skills/talking-photo",
       "install": "npx skills add synchronicity-labs/skills --skill talking-photo"

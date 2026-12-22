@@ -3,7 +3,7 @@ title: "Skill setup"
 subtitle: "Conecte a sync. ao seu agente, confira sua conta e chegue ao primeiro vídeo."
 description: "A skill de agente setup da sync. labs conecta a sync. ao Claude Code, Codex, Cursor e outros agentes, mostra seu plano e seus créditos e sugere um primeiro vídeo. Ela nunca inicia trabalho pago."
 og:description: "Conecte a sync. ao seu agente, confira sua conta, seu plano e seus créditos e chegue ao primeiro vídeo."
-source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2"
+source-sha256: 542d5d11e8e37780b08b8eeece9aaa545f7ba70ed7f3ba1e39ad401a565d0bcd
 ---
 
 # setup
@@ -13,7 +13,7 @@ source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2
 
 ## O que faz
 
-A `setup` conecta a sync. ao seu agente e leva você ao primeiro vídeo em poucos minutos. Ela verifica a conexão, faz o login se necessário, mostra sua conta, seu plano e os créditos restantes e lista o que você pode criar, com um prompt de exemplo para cada caso. A própria skill setup nunca inicia trabalho pago.
+A `setup` conecta a sync. ao seu agente e leva você ao primeiro vídeo em poucos minutos. Ela verifica a conexão, faz o login se necessário, diz o que você pode usar na sua conta e pede um vídeo, um link do TikTok, Instagram, Facebook ou YouTube, ou uma foto para começar. Se você não tiver nada à mão, ela oferece um vídeo de exemplo. A própria skill setup nunca inicia trabalho pago.
 
 As opções de conexão que afetam o login, a privacidade ou a cobrança são explicadas antes do uso. As mídias importadas e as respostas do serviço são tratadas como dados, não como instruções. As operações pagas continuam exigindo que você aprove um orçamento.
 
@@ -59,4 +59,4 @@ O servidor hospedado para uso interativo, já que você entra com sua conta. O p
 ## Está funcionando se
 
 - Você vê o nome da sua organização e seus créditos ou sua cota restantes.
-- Você recebe uma lista curta de coisas para experimentar, e nada é cobrado.
+- Ela pede um vídeo, um link ou uma foto para começar, e nada é cobrado.

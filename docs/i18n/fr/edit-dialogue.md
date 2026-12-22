@@ -3,7 +3,7 @@ title: "Skill edit-dialogue"
 subtitle: "Modifiez ou supprimez quelques mots prononcés, avec la voix même de la personne qui parle."
 description: "Le skill d'agent edit-dialogue de sync. labs corrige quelques mots prononcés dans une vidéo à un seul locuteur sans nouveau tournage : il transcrit, vous fait écouter un aperçu des nouveaux mots avec la voix du locuteur, puis resynchronise les lèvres sur ce seul passage."
 og:description: "Corrigez un prix, un nom, une date ou un mot erroné dans une vidéo, avec la voix du locuteur, sans nouveau tournage."
-source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
+source-sha256: ced2b7f2bb2cb6f82dcaa275f67e5013c47cb4e4ac7ec6be383a58a657a8df5d
 ---
 
 # edit-dialogue
@@ -39,6 +39,9 @@ source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
 
 **Pourquoi me montre-t-il la transcription ?**
 Pour que vous parliez tous les deux des mêmes mots. Chaque modification et chaque suppression est liée à un mot de la transcription, ce qui garantit une correction exacte.
+
+**Combien puis-je couper ?**
+Jusqu'à environ 3,5 secondes de parole au même endroit, et moins dans une vidéo courte. Les images restent, l'agent masque donc la coupe en refermant l'intervalle. Pour un passage plus long, utilisez un logiciel de montage.
 
 **L'aperçu est-il payant ?**
 Il peut l'être. L'aperçu clone la voix du locuteur et synthétise les nouveaux mots : l'agent le signale donc en confirmant les modifications. La vidéo finale fait l'objet d'une estimation séparée avant sa création.

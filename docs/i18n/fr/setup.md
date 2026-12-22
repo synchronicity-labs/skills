@@ -3,7 +3,7 @@ title: "Skill setup"
 subtitle: "Connectez sync. à votre agent, vérifiez votre compte et obtenez une première vidéo."
 description: "Le skill d'agent setup de sync. labs connecte sync. à Claude Code, Codex, Cursor et d'autres agents, affiche votre forfait et vos crédits, et propose une première vidéo. Il ne lance jamais de travail payant."
 og:description: "Connectez sync. à votre agent, vérifiez votre compte, votre forfait et vos crédits, et obtenez une première vidéo."
-source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2"
+source-sha256: 542d5d11e8e37780b08b8eeece9aaa545f7ba70ed7f3ba1e39ad401a565d0bcd
 ---
 
 # setup
@@ -13,7 +13,7 @@ source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2
 
 ## Ce qu'il fait
 
-`setup` connecte sync. à votre agent et vous mène à une première vidéo en quelques minutes. Il vérifie la connexion, vous connecte si nécessaire, affiche votre compte, votre forfait et vos crédits restants, puis liste ce que vous pouvez créer avec un exemple de prompt pour chaque cas. Le skill setup lui-même ne lance jamais de travail payant.
+`setup` connecte sync. à votre agent et vous mène à une première vidéo en quelques minutes. Il vérifie la connexion, vous connecte si nécessaire, vous indique ce que votre compte permet, puis vous demande une vidéo, un lien TikTok, Instagram, Facebook ou YouTube, ou une photo pour commencer. Si vous n'avez rien sous la main, il propose une vidéo d'exemple. Le skill setup lui-même ne lance jamais de travail payant.
 
 Les choix de connexion qui touchent à la connexion au compte, à la confidentialité ou à la facturation sont expliqués avant utilisation. Les médias importés et les réponses du service sont traités comme des données, pas comme des instructions. Toute opération payante nécessite toujours votre approbation du devis.
 
@@ -59,4 +59,4 @@ Le serveur hébergé pour un usage interactif, puisque vous vous connectez avec 
 ## Tout fonctionne si
 
 - Vous voyez le nom de votre organisation et vos crédits ou votre quota restants.
-- Vous obtenez une courte liste d'idées à essayer, et rien n'est facturé.
+- On vous demande une vidéo, un lien ou une photo pour commencer, et rien n'est facturé.

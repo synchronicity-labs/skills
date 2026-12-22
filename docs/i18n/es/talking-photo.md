@@ -3,7 +3,7 @@ title: "Skill talking-photo"
 subtitle: "Haz hablar a una foto, un retrato o un personaje."
 description: "La skill de agente talking-photo de sync. labs convierte una foto, un retrato o un personaje ilustrado en un vídeo que habla a partir de un guion o una grabación, con una voz elegida de tu cuenta y una estimación antes de crear nada."
 og:description: "Convierte una foto, un retrato o un personaje ilustrado en un vídeo que habla desde tu agente."
-source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
+source-sha256: 2b357486dbe4fc2453ee199db801bac6d336a92480770e23c87b8cc873e6a3a2
 ---
 
 # talking-photo
@@ -28,7 +28,7 @@ Si aún no tienes imagen y tu agente puede generar imágenes, se ofrece a crear 
 ## Prueba
 
 - «Haz que el retrato de nuestra CEO diga: bienvenido a Acme, nos alegra que estés aquí»
-- «Crea una barista de dibujos animados simpática y haz que diga buenos días»
+- «Haz que esta foto de mi abuelo diga feliz cumpleaños, Emma»
 - «Haz que ./portrait.png diga lo que hay en ./greeting.mp3»
 
 ## Qué necesitas

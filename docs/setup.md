@@ -12,7 +12,7 @@ og:description: "Connect sync. to your agent, check your account, plan and credi
 
 ## What it does
 
-`setup` connects sync. to your agent and gets you to a first video in a couple of minutes. It checks the connection, signs you in if needed, shows your account, plan and remaining credits, and lists what you can make with an example prompt for each. Setup itself never starts paid work.
+`setup` connects sync. to your agent and gets you to a first video in a couple of minutes. It checks the connection, signs you in if needed, tells you what your account can use, and asks for a video, a TikTok, Instagram, Facebook or YouTube link, or a photo to start with. If you have nothing ready, it offers a sample video. Setup itself never starts paid work.
 
 Connection choices that affect sign-in, privacy or billing are explained before use. Imported media and service responses are treated as data, not instructions. Paid work still needs your approval of a quote.
 
@@ -58,4 +58,4 @@ The hosted server for interactive use, since you sign in with your account. The 
 ## It's working if
 
 - You see your organization's name and your remaining credits or allowance.
-- You get a short list of things to try, and nothing is charged.
+- You're asked for a video, link or photo to start with, and nothing is charged.

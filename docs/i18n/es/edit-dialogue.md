@@ -3,7 +3,7 @@ title: "Skill edit-dialogue"
 subtitle: "Cambia o elimina algunas palabras habladas con la propia voz de quien habla."
 description: "La skill de agente edit-dialogue de sync. labs corrige algunas palabras habladas en un vídeo con un solo hablante sin volver a grabar: transcribe, te deja escuchar las palabras nuevas con la propia voz de quien habla y vuelve a sincronizar los labios solo en esa parte."
 og:description: "Corrige un precio, un nombre, una fecha o una palabra equivocados en un vídeo, con la propia voz de quien habla y sin volver a grabar."
-source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
+source-sha256: ced2b7f2bb2cb6f82dcaa275f67e5013c47cb4e4ac7ec6be383a58a657a8df5d
 ---
 
 # edit-dialogue
@@ -39,6 +39,9 @@ source-sha256: 987e84b2b0109308cf6cc142fe8b371eee3106b2a26e7a6b633b9a2acf5a9fd7
 
 **¿Por qué me enseña la transcripción?**
 Para que los dos podáis señalar las mismas palabras. Cada cambio y cada eliminación se vinculan a una palabra de la transcripción, lo que mantiene la edición exacta.
+
+**¿Cuánto puedo cortar?**
+Hasta unos 3,5 segundos de locución en un mismo punto, y menos en un vídeo corto. Las imágenes se conservan, así que el agente disimula el corte cerrando el hueco. Para un pasaje más largo, usa un editor de vídeo.
 
 **¿La vista previa cuesta dinero?**
 Puede que sí. La vista previa clona la voz de quien habla y sintetiza las palabras nuevas, así que el agente lo menciona al confirmar los cambios. El vídeo final se estima por separado antes de crearlo.
