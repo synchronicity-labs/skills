@@ -56,5 +56,5 @@ No. The skill declines to put words in a real, identifiable person's mouth to de
 ## It's working if
 
 - The agent picks a voice from your account's list, not a made-up ID.
-- You see the quote before the video is created.
+- You see the quote before a paid video is created.
 - The output is one MP4 of the face speaking your exact words.

@@ -3,7 +3,7 @@ title: "Agent Skills von sync. labs"
 subtitle: "Lippensynchronisation, Synchronisation und sprechende Videos aus Claude Code, Codex, Cursor und anderen Agenten."
 description: "Installiere die offiziellen Agent Skills von sync. labs, um aus deinem Agenten Videos lippensynchron zu machen, Fotos und KI-Figuren sprechen zu lassen, zu übersetzen und zu synchronisieren, gesprochene Wörter zu korrigieren, Kampagnen zu lokalisieren, Lipsync im Batch auszuführen und sync. in Apps einzubauen."
 og:description: "Offizielle Agent Skills von sync. labs für Lipsync, Synchronisation, sprechende Fotos, Dialogbearbeitung, Kampagnenlokalisierung, Batch-Läufe und API-Integrationen."
-source-sha256: 3b079ee4280ba009a4f7c0a57ab0f2ef5478bf080f648ee77ac7c0ad55ec935e
+source-sha256: 7d5acaf91f16b5d6b582a2f0006d9885dd735cdf3fc371e9f22e42dd58fbaf3b
 ---
 
 # Agent Skills von sync. labs
@@ -84,7 +84,7 @@ Auf der Seite jedes Skills findest du Beispiel-Prompts, die Voraussetzungen, hä
 
 ## Kostenpflichtige Arbeit wird immer zuerst freigegeben
 
-Jede Generierung wird abgerechnet, deshalb nennt jeder Skill die Kosten, bevor kostenpflichtige Arbeit beginnt, und wartet auf dein Go. Wenn du nicht zweimal gefragt werden willst, nenne vorab ein Budget, zum Beispiel „leg los, alles unter 5 $ ist okay“. Läufe über viele Videos, etwa [localize-campaign](localize-campaign.md) und [batch-lipsync](batch-lipsync.md), nennen die Kosten für den gesamten Lauf und bieten vor dem Rest einen Pilotlauf an. Nach dieser einen Freigabe startet der Rest zusammen statt einzeln.
+Jeder Skill nennt die Kosten, bevor kostenpflichtige Arbeit beginnt, und wartet auf dein Go. Videos, die dein kostenloses Kontingent abdeckt, starten ohne Preisangabe. Wenn du nicht zweimal gefragt werden willst, nenne vorab ein Budget, zum Beispiel „leg los, alles unter 5 $ ist okay“. Läufe über viele Videos, etwa [localize-campaign](localize-campaign.md) und [batch-lipsync](batch-lipsync.md), nennen die Kosten für den gesamten Lauf und bieten vor dem Rest einen Pilotlauf an. Nach dieser einen Freigabe startet der Rest zusammen statt einzeln.
 
 <!-- llms-ignore -->
 ## Weitere Ressourcen

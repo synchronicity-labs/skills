@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `lipsync`, `talking-photo`, `ai-video-to-talking` and `translate-and-dub` no longer show a price or wait for cost approval when the quote's `coverage` is `free`. Paid work is still quoted first.
+- `translate-and-dub` offers to dub the part that fits when a video is longer than the plan dubs, with `startTime` and `endTime` on `dubbing_create`, instead of stopping at the refusal.
 - A still image with several faces can now animate just one: `talking-photo` asks whose lips should move and sends a point on that face as `options.active_speaker_detection` `{ frame_number: 0, coordinates }`, and the other faces stay still. Group photos are no longer a reason to refuse a picture.
 - `lipsync` finds a chosen speaker's face with `faces_detect` and `faces_get` when they're listed and sends that face's center, instead of estimating pixels. `sync-api` documents the same flow over REST (`POST` and `GET /v2/assets/{id}/faces`).
 - The shared connection reference runs `@sync.so/mcp-server` at a pinned version (`0.3.40`), not `@latest`, so an agent never runs a package version nobody reviewed. Before the emailed-code setup, the agent now tells the user what it installs and changes and waits for their OK. It also says how to undo it. OpenAI's plugin checks flagged the earlier text as an untrusted, mutable source that persists beyond the session.

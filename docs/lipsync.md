@@ -44,7 +44,7 @@ Use it when you already have footage of a real person and want them to say somet
 ## Common questions
 
 **Why did it stop and ask me before making the video?**
-Every generation is billed, so the skill always shows the estimate first and waits for approval. Say "go ahead, anything under $5 is fine" up front and it won't stop twice.
+Paid generations always show the estimate first and wait for approval. If your free allowance covers the video, the agent goes ahead without asking about cost. Say "go ahead, anything under $5 is fine" up front and it won't stop twice.
 
 **My audio is longer than my video. What happens?**
 The agent asks which [sync mode](https://sync.so/docs/developer-guides/sync-mode) you want: play the video forward and back (`bounce`, the default), loop it, cut the speech when the video ends, keep the video going silently, or speed the video up or down to fit (`remap`).
@@ -63,6 +63,6 @@ The agent gives you the exact output link. In a coding agent it offers to downlo
 
 ## It's working if
 
-- You see a quote before any generation starts.
+- You see a quote before any paid generation starts.
 - Local files are uploaded once, and a retry reuses the same upload.
 - The final message has a link that plays your video with the new speech.

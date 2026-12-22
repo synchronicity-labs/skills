@@ -83,7 +83,7 @@ Each skill's page has example prompts, what you need, common questions and how t
 
 ## Paid work is always approved first
 
-Every generation is billed, so every skill quotes the cost before it starts paid work and waits for you to say go. If you'd rather not be asked twice, give a budget up front, for example "go ahead, anything under $5 is fine". Runs over many videos, such as [localize-campaign](localize-campaign.md) and [batch-lipsync](batch-lipsync.md), quote the whole run and offer a pilot before the rest. After that one approval, the rest start together instead of one by one.
+Every skill quotes the cost before it starts paid work and waits for you to say go. Videos your free allowance covers go ahead without a price. If you'd rather not be asked twice, give a budget up front, for example "go ahead, anything under $5 is fine". Runs over many videos, such as [localize-campaign](localize-campaign.md) and [batch-lipsync](batch-lipsync.md), quote the whole run and offer a pilot before the rest. After that one approval, the rest start together instead of one by one.
 
 <!-- llms-ignore -->
 ## Related resources

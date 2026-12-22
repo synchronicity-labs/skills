@@ -3,7 +3,7 @@ title: "Skill ai-video-to-talking"
 subtitle: "Dê falas a clipes gerados por IA no Veo, Kling, Sora e outros."
 description: "A skill de agente ai-video-to-talking da sync. labs dá falas a vídeos gerados por IA no Veo, Kling, Sora, Runway e outros geradores, escolhe uma voz adequada e sincroniza os lábios do personagem, inclusive em cenas com vários planos."
 og:description: "Faça personagens de vídeos gerados por IA dizerem as suas falas, incluindo cenas com vários planos e dois personagens."
-source-sha256: 2da61aa54d453eba92f1fa339fa9da3fa171c87d410601398b6427170f09c5bd
+source-sha256: f6f44e1faadb7768ea559e6d0d9519134c878e6e9c7389dde2bb1791204fc63a
 ---
 
 # ai-video-to-talking
@@ -54,5 +54,5 @@ Sim, grave e envie o áudio. A skill também pode clonar uma voz, mas só quando
 ## Está funcionando se
 
 - O personagem diz exatamente as suas palavras, com uma voz que combina com ele.
-- Nada é gerado antes de você aprovar a fala, a voz e o custo.
+- Nada é gerado antes de você aprovar a fala, a voz e o custo, se houver.
 - Em uma cena com vários planos, cada fala cai no personagem certo.

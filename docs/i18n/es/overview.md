@@ -3,7 +3,7 @@ title: "Skills de agente de sync. labs"
 subtitle: "Sincroniza labios, dobla y crea vídeos que hablan desde Claude Code, Codex, Cursor y otros agentes."
 description: "Instala las skills de agente oficiales de sync. labs para sincronizar los labios de vídeos, hacer hablar a fotos y personajes de IA, traducir y doblar, corregir palabras habladas, localizar campañas, sincronizar labios por lotes e integrar sync. en apps desde tu agente."
 og:description: "Skills de agente oficiales de sync. labs para lipsync, doblaje, fotos que hablan, edición de diálogos, localización de campañas, ejecuciones por lotes e integraciones con la API."
-source-sha256: 3b079ee4280ba009a4f7c0a57ab0f2ef5478bf080f648ee77ac7c0ad55ec935e
+source-sha256: 7d5acaf91f16b5d6b582a2f0006d9885dd735cdf3fc371e9f22e42dd58fbaf3b
 ---
 
 # Skills de agente de sync. labs
@@ -84,7 +84,7 @@ La página de cada skill incluye prompts de ejemplo, lo que necesitas, preguntas
 
 ## El trabajo de pago siempre se aprueba antes
 
-Cada generación se factura, así que cada skill indica el coste antes de empezar trabajo de pago y espera a que des luz verde. Si prefieres que no te pregunte dos veces, fija un presupuesto desde el principio, por ejemplo «adelante, cualquier cosa por debajo de $5 me vale». Las ejecuciones con muchos vídeos, como [localize-campaign](localize-campaign.md) y [batch-lipsync](batch-lipsync.md), estiman el coste de toda la ejecución y ofrecen un piloto antes del resto. Tras esa única aprobación, el resto arranca a la vez en lugar de uno a uno.
+Cada skill indica el coste antes de empezar trabajo de pago y espera a que des luz verde. Los vídeos que cubre tu cuota gratuita siguen adelante sin mostrar un precio. Si prefieres que no te pregunte dos veces, fija un presupuesto desde el principio, por ejemplo «adelante, cualquier cosa por debajo de $5 me vale». Las ejecuciones con muchos vídeos, como [localize-campaign](localize-campaign.md) y [batch-lipsync](batch-lipsync.md), estiman el coste de toda la ejecución y ofrecen un piloto antes del resto. Tras esa única aprobación, el resto arranca a la vez en lugar de uno a uno.
 
 <!-- llms-ignore -->
 ## Recursos relacionados

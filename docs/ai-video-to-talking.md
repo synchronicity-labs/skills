@@ -53,5 +53,5 @@ Yes, record it and pass the audio. The skill can also clone a voice, but only wh
 ## It's working if
 
 - The character says your exact words, in a voice that suits them.
-- Nothing is generated before you approve the line, the voice and the cost.
+- Nothing is generated before you approve the line, the voice and any cost.
 - For a multi-shot scene, each line lands on the right character.

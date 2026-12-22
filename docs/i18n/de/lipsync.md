@@ -3,7 +3,7 @@ title: "lipsync-Skill"
 subtitle: "Mach ein Video lippensynchron zu neuem Audio oder einem getippten Skript."
 description: "Der lipsync-Skill von sync. labs lässt eine Person in einem Video zu neuer Sprache passen: einem Voiceover, einem neu aufgenommenen Take, einem Song oder einem Skript, das sync. vertont. Er nennt zuerst die Kosten und wartet auf deine Freigabe."
 og:description: "Mach aus deinem Agenten ein Video einer echten Person lippensynchron zu neuem Audio oder einem getippten Skript, mit einer Kostenschätzung vor jeder Generierung."
-source-sha256: 58edce026081002df42de0999296238a3f949e65c29651b4a6a39fe8a9bac0f3
+source-sha256: 85a99a11d63f4a3e1147cf5a3d7f8f76fe8266d1c049db517d9dac37cc9e0f1f
 ---
 
 # lipsync
@@ -45,7 +45,7 @@ Nutze ihn, wenn du bereits Aufnahmen einer echten Person hast und sie etwas ande
 ## Häufige Fragen
 
 **Warum hat er angehalten und mich gefragt, bevor er das Video erstellt hat?**
-Jede Generierung wird abgerechnet, deshalb zeigt der Skill immer zuerst die Kostenschätzung und wartet auf deine Freigabe. Sag gleich zu Beginn „leg los, alles unter 5 $ ist okay“, dann hält er nicht zweimal an.
+Bei kostenpflichtigen Generierungen zeigt der Skill immer zuerst die Kostenschätzung und wartet auf deine Freigabe. Wenn dein kostenloses Kontingent das Video abdeckt, macht der Agent weiter, ohne nach den Kosten zu fragen. Sag gleich zu Beginn „leg los, alles unter 5 $ ist okay“, dann hält er nicht zweimal an.
 
 **Mein Audio ist länger als mein Video. Was passiert?**
 Der Agent fragt, welchen [Sync-Modus](https://sync.so/docs/developer-guides/sync-mode) du willst: das Video vor- und zurücklaufen lassen (`bounce`, der Standard), es in einer Schleife abspielen, die Sprache am Videoende abschneiden, das Video stumm weiterlaufen lassen oder das Video schneller oder langsamer abspielen, damit es passt (`remap`).
@@ -64,6 +64,6 @@ Der Agent gibt dir den genauen Link zum Ergebnis. In einem Coding-Agenten bietet
 
 ## Es funktioniert, wenn
 
-- Du eine Kostenschätzung siehst, bevor eine Generierung startet.
+- Du eine Kostenschätzung siehst, bevor eine kostenpflichtige Generierung startet.
 - Lokale Dateien einmal hochgeladen werden und ein erneuter Versuch denselben Upload wiederverwendet.
 - Die letzte Nachricht einen Link enthält, der dein Video mit der neuen Sprache abspielt.
