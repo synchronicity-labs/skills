@@ -3,7 +3,7 @@ title: "Skill talking-photo"
 subtitle: "Faça uma foto, um retrato ou um personagem falar."
 description: "A skill de agente talking-photo da sync. labs transforma uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir de um roteiro ou de uma gravação, com uma voz escolhida da sua conta e uma estimativa antes de criar qualquer coisa."
 og:description: "Transforme uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir do seu agente."
-source-sha256: 7fec381a6b1413b2b4c623715972f3f149e6e01c63067346679935f5f00b342a
+source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
 ---
 
 # talking-photo
@@ -57,5 +57,5 @@ Não. A skill se recusa a colocar palavras na boca de uma pessoa real e identifi
 ## Está funcionando se
 
 - O agente escolhe uma voz da lista da sua conta, não um ID inventado.
-- Você vê a estimativa antes de o vídeo ser criado.
+- Você vê a estimativa antes de um vídeo pago ser criado.
 - O resultado é um único MP4 do rosto dizendo exatamente as suas palavras.

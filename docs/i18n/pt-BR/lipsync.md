@@ -3,7 +3,7 @@ title: "Skill lipsync"
 subtitle: "Sincronize os lábios de um vídeo com um novo áudio ou um roteiro digitado."
 description: "A skill de agente lipsync da sync. labs faz uma pessoa em um vídeo acompanhar uma nova fala: uma narração, uma tomada regravada, uma música ou um roteiro que a sync. narra. Ela informa o custo e espera a aprovação antes."
 og:description: "Sincronize os lábios de um vídeo de uma pessoa real com um novo áudio ou um roteiro digitado a partir do seu agente, com uma estimativa antes de qualquer geração."
-source-sha256: 58edce026081002df42de0999296238a3f949e65c29651b4a6a39fe8a9bac0f3
+source-sha256: 85a99a11d63f4a3e1147cf5a3d7f8f76fe8266d1c049db517d9dac37cc9e0f1f
 ---
 
 # lipsync
@@ -45,7 +45,7 @@ Use quando você já tem imagens de uma pessoa real e quer que ela diga outra co
 ## Perguntas frequentes
 
 **Por que parou para me perguntar antes de criar o vídeo?**
-Toda geração é cobrada, então a skill sempre mostra a estimativa primeiro e espera a aprovação. Diga logo de início “pode seguir, qualquer coisa abaixo de $5 está ok” e ela não vai parar duas vezes.
+Em gerações pagas, a skill sempre mostra a estimativa primeiro e espera a aprovação. Se a sua cota gratuita cobrir o vídeo, o agente segue em frente sem perguntar sobre o custo. Diga logo de início “pode seguir, qualquer coisa abaixo de $5 está ok” e ela não vai parar duas vezes.
 
 **Meu áudio é mais longo que o vídeo. O que acontece?**
 O agente pergunta qual [modo de sincronização](https://sync.so/docs/developer-guides/sync-mode) você quer: reproduzir o vídeo para frente e para trás (`bounce`, o padrão), repeti-lo em loop, cortar a fala quando o vídeo termina, continuar o vídeo em silêncio ou acelerar ou desacelerar o vídeo para caber (`remap`).
@@ -64,6 +64,6 @@ O agente passa o link exato do resultado. Em um agente de programação, ele se 
 
 ## Está funcionando se
 
-- Você vê uma estimativa antes de qualquer geração começar.
+- Você vê uma estimativa antes de qualquer geração paga começar.
 - Os arquivos locais são enviados uma única vez, e uma nova tentativa reutiliza o mesmo upload.
 - A mensagem final traz um link que reproduz seu vídeo com a nova fala.

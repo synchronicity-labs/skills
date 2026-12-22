@@ -3,7 +3,7 @@ title: "Skills d'agent de sync. labs"
 subtitle: "Synchronisez les lèvres, doublez et créez des vidéos parlantes depuis Claude Code, Codex, Cursor et d'autres agents."
 description: "Installez les skills d'agent officiels de sync. labs pour synchroniser les lèvres de vidéos, faire parler des photos et des personnages IA, traduire et doubler, corriger des mots prononcés, localiser des campagnes, lancer du lipsync par lots et intégrer sync. dans vos applications depuis votre agent."
 og:description: "Skills d'agent officiels de sync. labs pour le lipsync, le doublage, les photos parlantes, la modification de dialogues, la localisation de campagnes, les traitements par lots et les intégrations API."
-source-sha256: 3b079ee4280ba009a4f7c0a57ab0f2ef5478bf080f648ee77ac7c0ad55ec935e
+source-sha256: 7d5acaf91f16b5d6b582a2f0006d9885dd735cdf3fc371e9f22e42dd58fbaf3b
 ---
 
 # Skills d'agent de sync. labs
@@ -84,7 +84,7 @@ La page de chaque skill présente des exemples de prompts, les prérequis, les q
 
 ## Le travail payant est toujours validé d'abord
 
-Chaque génération est facturée : chaque skill annonce donc le coût avant de lancer un travail payant et attend votre feu vert. Si vous préférez ne pas être sollicité deux fois, fixez un budget dès le départ, par exemple « vas-y, tout ce qui coûte moins de 5 $ me va ». Les traitements portant sur de nombreuses vidéos, comme [localize-campaign](localize-campaign.md) et [batch-lipsync](batch-lipsync.md), chiffrent l'ensemble du traitement et proposent un pilote avant le reste. Après cette seule validation, le reste démarre ensemble plutôt qu'un par un.
+Chaque skill annonce le coût avant de lancer un travail payant et attend votre feu vert. Les vidéos couvertes par votre quota gratuit sont lancées sans afficher de prix. Si vous préférez ne pas être sollicité deux fois, fixez un budget dès le départ, par exemple « vas-y, tout ce qui coûte moins de 5 $ me va ». Les traitements portant sur de nombreuses vidéos, comme [localize-campaign](localize-campaign.md) et [batch-lipsync](batch-lipsync.md), chiffrent l'ensemble du traitement et proposent un pilote avant le reste. Après cette seule validation, le reste démarre ensemble plutôt qu'un par un.
 
 <!-- llms-ignore -->
 ## Ressources associées

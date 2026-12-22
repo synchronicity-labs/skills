@@ -3,7 +3,7 @@ title: "Skill lipsync"
 subtitle: "Synchronisez les lèvres d'une vidéo avec un nouvel audio ou un script saisi."
 description: "Le skill d'agent lipsync de sync. labs fait correspondre une personne filmée à une nouvelle parole : une voix off, une prise réenregistrée, une chanson ou un script auquel sync. donne une voix. Il annonce d'abord le coût et attend votre accord."
 og:description: "Synchronisez depuis votre agent les lèvres d'une vidéo d'une personne réelle avec un nouvel audio ou un script saisi, avec une estimation avant toute génération."
-source-sha256: 58edce026081002df42de0999296238a3f949e65c29651b4a6a39fe8a9bac0f3
+source-sha256: 85a99a11d63f4a3e1147cf5a3d7f8f76fe8266d1c049db517d9dac37cc9e0f1f
 ---
 
 # lipsync
@@ -45,7 +45,7 @@ Utilisez-le quand vous avez déjà des images d'une personne réelle et que vous
 ## Questions fréquentes
 
 **Pourquoi s'est-il arrêté pour me demander avant de créer la vidéo ?**
-Chaque génération est facturée : le skill affiche donc toujours l'estimation d'abord et attend votre accord. Dites dès le départ « vas-y, tout ce qui coûte moins de 5 $ me va » et il ne s'arrêtera pas deux fois.
+Pour une génération payante, le skill affiche toujours l'estimation d'abord et attend votre accord. Si votre quota gratuit couvre la vidéo, l'agent continue sans vous interroger sur le coût. Dites dès le départ « vas-y, tout ce qui coûte moins de 5 $ me va » et il ne s'arrêtera pas deux fois.
 
 **Mon audio est plus long que ma vidéo. Que se passe-t-il ?**
 L'agent vous demande quel [mode de synchronisation](https://sync.so/docs/developer-guides/sync-mode) vous voulez : lire la vidéo en aller-retour (`bounce`, par défaut), la mettre en boucle, couper la parole à la fin de la vidéo, prolonger la vidéo en silence, ou accélérer ou ralentir la vidéo pour qu'elle corresponde (`remap`).
@@ -64,6 +64,6 @@ L'agent vous donne le lien exact du résultat. Dans un agent de code, il propose
 
 ## Tout fonctionne si
 
-- Vous voyez une estimation avant le lancement de toute génération.
+- Vous voyez une estimation avant le lancement de toute génération payante.
 - Les fichiers locaux sont importés une seule fois, et une nouvelle tentative réutilise le même import.
 - Le message final contient un lien qui lit votre vidéo avec la nouvelle parole.

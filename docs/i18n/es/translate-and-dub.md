@@ -3,7 +3,7 @@ title: "Skill translate-and-dub"
 subtitle: "Dobla un vídeo a otros idiomas con los labios sincronizados."
 description: "La skill de agente translate-and-dub de sync. labs traduce la locución de un vídeo a otros idiomas y vuelve a sincronizar los labios de quien habla, a partir de un archivo local, una URL o un enlace de YouTube, TikTok, Instagram o Facebook."
 og:description: "Dobla un vídeo a otros idiomas con los labios sincronizados desde tu agente, con una estimación por idioma antes de empezar."
-source-sha256: 7f634da776bfe7c98f91c58950211d376361728413314e96ff125972692270bb
+source-sha256: 665dfef51758d1c33d2c329ddb3ed6965daaef21857f758cfa113d17daadbf72
 ---
 
 # translate-and-dub
@@ -42,6 +42,9 @@ El agente consulta la lista actualizada antes de estimar el coste. Si un idioma 
 
 **¿Cómo se calcula el precio?**
 Por la duración del vídeo original, una vez por idioma. La estimación muestra el desglose por idioma y el total. Si no incluye los cargos de un proveedor de voz externo, el agente te lo indica.
+
+**Mi vídeo dura más de lo que permite mi plan.**
+El agente te propone doblar la parte que cabe, por ejemplo los primeros segundos, sin volver a subir el vídeo. Si tu cuota gratuita la cubre, no te pregunta por el coste.
 
 **¿Se traduce el texto que aparece en pantalla?**
 No. Los títulos, los subtítulos incrustados y los logotipos se quedan como están. Solo cambia la locución.

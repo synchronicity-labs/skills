@@ -3,7 +3,7 @@ title: "Skill lipsync"
 subtitle: "Sincroniza los labios de un vídeo con un audio nuevo o un guion escrito."
 description: "La skill de agente lipsync de sync. labs hace que una persona de un vídeo coincida con una nueva locución: una voz en off, una toma regrabada, una canción o un guion al que sync. pone voz. Primero estima el coste y espera tu aprobación."
 og:description: "Sincroniza los labios de un vídeo de una persona real con un audio nuevo o un guion escrito desde tu agente, con una estimación antes de cada generación."
-source-sha256: 58edce026081002df42de0999296238a3f949e65c29651b4a6a39fe8a9bac0f3
+source-sha256: 85a99a11d63f4a3e1147cf5a3d7f8f76fe8266d1c049db517d9dac37cc9e0f1f
 ---
 
 # lipsync
@@ -45,7 +45,7 @@ Antes de cobrar nada, el agente guarda tus archivos en sync., calcula la duraci�
 ## Preguntas frecuentes
 
 **¿Por qué se detuvo a preguntarme antes de crear el vídeo?**
-Cada generación se factura, así que la skill siempre muestra primero la estimación y espera tu aprobación. Di desde el principio «adelante, cualquier cosa por debajo de $5 me vale» y no se detendrá dos veces.
+En las generaciones de pago, la skill siempre muestra primero la estimación y espera tu aprobación. Si tu cuota gratuita cubre el vídeo, el agente sigue adelante sin preguntarte por el coste. Di desde el principio «adelante, cualquier cosa por debajo de $5 me vale» y no se detendrá dos veces.
 
 **Mi audio es más largo que mi vídeo. ¿Qué pasa?**
 El agente te pregunta qué [modo de sincronización](https://sync.so/docs/developer-guides/sync-mode) quieres: reproducir el vídeo hacia delante y hacia atrás (`bounce`, el predeterminado), repetirlo en bucle, cortar la locución cuando termina el vídeo, mantener el vídeo en silencio o acelerarlo o ralentizarlo para que encaje (`remap`).
@@ -64,6 +64,6 @@ El agente te da el enlace exacto del resultado. En un agente de programación, s
 
 ## Funciona si
 
-- Ves una estimación antes de que empiece cualquier generación.
+- Ves una estimación antes de que empiece cualquier generación de pago.
 - Los archivos locales se suben una sola vez y un reintento reutiliza la misma subida.
 - El mensaje final tiene un enlace que reproduce tu vídeo con la nueva locución.

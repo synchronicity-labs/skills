@@ -3,7 +3,7 @@ title: "ai-video-to-talking-Skill"
 subtitle: "Gib KI-generierten Clips aus Veo, Kling, Sora und anderen Dialog."
 description: "Der ai-video-to-talking-Skill von sync. labs gibt KI-generierten Videos aus Veo, Kling, Sora, Runway und anderen Generatoren Dialog, wählt eine passende Stimme und macht die Figur lippensynchron, auch in Szenen mit mehreren Einstellungen."
 og:description: "Lass Figuren in KI-generierten Videos deine Sätze sprechen, auch in Szenen mit mehreren Einstellungen und zwei Figuren."
-source-sha256: 2da61aa54d453eba92f1fa339fa9da3fa171c87d410601398b6427170f09c5bd
+source-sha256: f6f44e1faadb7768ea559e6d0d9519134c878e6e9c7389dde2bb1791204fc63a
 ---
 
 # ai-video-to-talking
@@ -54,5 +54,5 @@ Ja, nimm sie auf und übergib das Audio. Der Skill kann auch eine Stimme klonen,
 ## Es funktioniert, wenn
 
 - Die Figur genau deine Worte spricht, mit einer Stimme, die zu ihr passt.
-- Nichts generiert wird, bevor du Satz, Stimme und Kosten freigegeben hast.
+- Nichts generiert wird, bevor du Satz, Stimme und etwaige Kosten freigegeben hast.
 - In einer Szene mit mehreren Einstellungen jeder Satz bei der richtigen Figur landet.

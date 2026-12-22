@@ -42,6 +42,9 @@ The agent checks the live list before quoting. If a language isn't there, it nam
 **How is it priced?**
 By the length of the source video, once per language. The quote shows the breakdown per language and the total. If external voice-provider charges are excluded, the agent says so.
 
+**My video is longer than my plan allows.**
+The agent offers to dub the part that fits, such as the first seconds, without a new upload. If your free allowance covers it, it doesn't ask about cost.
+
 **Is on-screen text translated?**
 No. Titles, captions and logos stay as they are. Only the speech changes.
 

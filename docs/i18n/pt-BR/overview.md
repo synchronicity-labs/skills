@@ -3,7 +3,7 @@ title: "Skills de agente da sync. labs"
 subtitle: "Sincronize lábios, duble e crie vídeos falados no Claude Code, Codex, Cursor e outros agentes."
 description: "Instale as skills de agente oficiais da sync. labs para sincronizar os lábios de vídeos, fazer fotos e personagens de IA falarem, traduzir e dublar, corrigir palavras faladas, localizar campanhas, rodar lipsync em lote e integrar a sync. a apps a partir do seu agente."
 og:description: "Skills de agente oficiais da sync. labs para lipsync, dublagem, fotos falantes, edição de diálogos, localização de campanhas, execuções em lote e integrações com a API."
-source-sha256: 3b079ee4280ba009a4f7c0a57ab0f2ef5478bf080f648ee77ac7c0ad55ec935e
+source-sha256: 7d5acaf91f16b5d6b582a2f0006d9885dd735cdf3fc371e9f22e42dd58fbaf3b
 ---
 
 # Skills de agente da sync. labs
@@ -84,7 +84,7 @@ A página de cada skill traz prompts de exemplo, o que você precisa, perguntas 
 
 ## Trabalho pago é sempre aprovado antes
 
-Toda geração é cobrada, então toda skill informa o custo antes de iniciar um trabalho pago e espera o seu sinal verde. Se preferir não ser consultado duas vezes, defina um orçamento logo de início, por exemplo “pode seguir, qualquer coisa abaixo de $5 está ok”. Execuções com muitos vídeos, como [localize-campaign](localize-campaign.md) e [batch-lipsync](batch-lipsync.md), estimam o custo da execução inteira e oferecem um piloto antes do restante. Depois dessa única aprovação, o restante começa junto em vez de um por um.
+Toda skill informa o custo antes de iniciar um trabalho pago e espera o seu sinal verde. Os vídeos cobertos pela sua cota gratuita seguem sem mostrar um preço. Se preferir não ser consultado duas vezes, defina um orçamento logo de início, por exemplo “pode seguir, qualquer coisa abaixo de $5 está ok”. Execuções com muitos vídeos, como [localize-campaign](localize-campaign.md) e [batch-lipsync](batch-lipsync.md), estimam o custo da execução inteira e oferecem um piloto antes do restante. Depois dessa única aprovação, o restante começa junto em vez de um por um.
 
 <!-- llms-ignore -->
 ## Recursos relacionados
