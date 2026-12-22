@@ -14,7 +14,7 @@ og:description: "Turn a photo, headshot or illustrated character into a talking 
 
 `talking-photo` turns a still image into a talking video. Give it a photo, a headshot or an illustrated character, plus either a script or a recording, and it returns an MP4 of that face speaking. The video is as long as the speech.
 
-If you don't have a picture yet and your agent can generate images, it offers to make one that works well: one clear face, looking at the camera, head and shoulders.
+If you don't have a picture, the agent asks for a photo of a person, or offers to start from a video or social link instead. A picture made in a chat app such as ChatGPT has to be downloaded and attached before sync. can use it.
 
 ## When to reach for it
 
