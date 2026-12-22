@@ -39,6 +39,9 @@ og:description: "Fix a wrong price, name, date or word in a video, in the speake
 **Why does it show me the transcript?**
 So you can both point at the same words. Every change and removal is tied to a word in the transcript, which keeps the edit exact.
 
+**How much can I cut?**
+Up to about 3.5 seconds of speech in one place, and less in a short video. The footage stays, so the agent hides a cut by closing the gap. For a longer passage, use a video editor.
+
 **Does the preview cost money?**
 It can. The preview clones the speaker's voice and synthesizes the new words, so the agent mentions it when confirming the edits. The final video is quoted separately before it's created.
 

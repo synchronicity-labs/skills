@@ -3,7 +3,7 @@ title: "Skill talking-photo"
 subtitle: "Faça uma foto, um retrato ou um personagem falar."
 description: "A skill de agente talking-photo da sync. labs transforma uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir de um roteiro ou de uma gravação, com uma voz escolhida da sua conta e uma estimativa antes de criar qualquer coisa."
 og:description: "Transforme uma foto, um retrato ou um personagem ilustrado em um vídeo falado a partir do seu agente."
-source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
+source-sha256: 7f589ce74a59d1a4729a4c7b715ca89c1008ed1798cd3f75ebb5d28704f84165
 ---
 
 # talking-photo
@@ -15,7 +15,7 @@ source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
 
 A `talking-photo` transforma uma imagem estática em um vídeo falado. Envie uma foto, um retrato ou um personagem ilustrado, junto com um roteiro ou uma gravação, e ela devolve um MP4 desse rosto falando. O vídeo tem a mesma duração da fala.
 
-Se você ainda não tem uma imagem e o seu agente consegue gerar imagens, ele se oferece para criar uma que funcione bem: um único rosto nítido, olhando para a câmera, enquadrado da cabeça aos ombros.
+Se você não tem uma imagem, o agente pede a foto de uma pessoa ou sugere começar com um vídeo ou um link de rede social. Uma imagem criada em um app de chat como o ChatGPT precisa ser baixada e anexada antes que a sync. possa usá-la.
 
 ## Quando usar
 
@@ -28,7 +28,7 @@ Se você ainda não tem uma imagem e o seu agente consegue gerar imagens, ele se
 ## Experimente
 
 - “Faça o retrato da nossa CEO dizer: bem-vindo à Acme, que bom ter você aqui”
-- “Crie uma barista simpática em estilo cartoon e faça ela dizer bom dia”
+- “Faça esta foto do meu avô dizer feliz aniversário, Emma”
 - “Faça ./portrait.png dizer o que está em ./greeting.mp3”
 
 ## O que você precisa

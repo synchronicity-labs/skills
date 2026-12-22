@@ -15,7 +15,7 @@ If no sync. tools are available, follow [references/connect.md](references/conne
 
 ## Inputs
 
-- **Video:** a local file, a public URL, a sync. video asset ID, or a social link.
+- **Video:** a local file, a public URL, a sync. video asset ID, or a TikTok, Instagram, Facebook or YouTube link. Get this before voices or scripts. If the user has none, a photo works with the talking-photo skill, or offer the sync. sample video, `https://assets.sync.so/videos/samples/influencer.mp4`, as `videoUrl`.
 - **Speech:** an audio file, URL or asset, or a script plus a voice.
 
 Ask only for what's missing. Never invent the words.

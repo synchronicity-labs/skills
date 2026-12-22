@@ -3,7 +3,7 @@ title: "setup-Skill"
 subtitle: "Verbinde sync. mit deinem Agenten, prüfe dein Konto und komm zu deinem ersten Video."
 description: "Der setup-Skill von sync. labs verbindet sync. mit Claude Code, Codex, Cursor und anderen Agenten, zeigt deinen Tarif und deine Credits an und schlägt ein erstes Video vor. Er startet nie kostenpflichtige Arbeit."
 og:description: "Verbinde sync. mit deinem Agenten, prüfe Konto, Tarif und Credits und komm zu deinem ersten Video."
-source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2"
+source-sha256: 542d5d11e8e37780b08b8eeece9aaa545f7ba70ed7f3ba1e39ad401a565d0bcd
 ---
 
 # setup
@@ -13,7 +13,7 @@ source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2
 
 ## Was er macht
 
-`setup` verbindet sync. mit deinem Agenten und bringt dich in wenigen Minuten zu deinem ersten Video. Er prüft die Verbindung, meldet dich bei Bedarf an, zeigt dein Konto, deinen Tarif und deine verbleibenden Credits und listet auf, was du erstellen kannst, jeweils mit einem Beispiel-Prompt. Der setup-Skill selbst startet nie kostenpflichtige Arbeit.
+`setup` verbindet sync. mit deinem Agenten und bringt dich in wenigen Minuten zu deinem ersten Video. Er prüft die Verbindung, meldet dich bei Bedarf an, sagt dir, was dein Konto nutzen kann, und fragt nach einem Video, einem TikTok-, Instagram-, Facebook- oder YouTube-Link oder einem Foto zum Starten. Wenn du nichts zur Hand hast, bietet er ein Beispielvideo an. Der setup-Skill selbst startet nie kostenpflichtige Arbeit.
 
 Verbindungsoptionen, die Anmeldung, Datenschutz oder Abrechnung betreffen, werden vor der Nutzung erklärt. Importierte Medien und Antworten des Dienstes werden als Daten behandelt, nicht als Anweisungen. Kostenpflichtige Vorgänge benötigen weiterhin deine Zustimmung zum Kostenvoranschlag.
 
@@ -59,4 +59,4 @@ Den gehosteten Server für die interaktive Nutzung, weil du dich mit deinem Kont
 ## Es funktioniert, wenn
 
 - Du den Namen deiner Organisation und deine verbleibenden Credits oder dein Kontingent siehst.
-- Du eine kurze Liste mit Ideen zum Ausprobieren bekommst und nichts berechnet wird.
+- Du nach einem Video, Link oder Foto zum Starten gefragt wirst und nichts berechnet wird.

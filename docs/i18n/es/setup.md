@@ -3,7 +3,7 @@ title: "Skill setup"
 subtitle: "Conecta sync. a tu agente, revisa tu cuenta y llega a tu primer vídeo."
 description: "La skill de agente setup de sync. labs conecta sync. a Claude Code, Codex, Cursor y otros agentes, muestra tu plan y tus créditos y te sugiere un primer vídeo. Nunca inicia trabajo de pago."
 og:description: "Conecta sync. a tu agente, revisa tu cuenta, tu plan y tus créditos y llega a tu primer vídeo."
-source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2"
+source-sha256: 542d5d11e8e37780b08b8eeece9aaa545f7ba70ed7f3ba1e39ad401a565d0bcd
 ---
 
 # setup
@@ -13,7 +13,7 @@ source-sha256: "a70f996d1087e283947ecd88b7b219296cb72a977a3939556997446eb9bbf2c2
 
 ## Qué hace
 
-`setup` conecta sync. a tu agente y te lleva a tu primer vídeo en un par de minutos. Comprueba la conexión, inicia sesión si hace falta, muestra tu cuenta, tu plan y los créditos que te quedan, y enumera lo que puedes crear con un prompt de ejemplo para cada caso. La propia skill setup nunca inicia trabajo de pago.
+`setup` conecta sync. a tu agente y te lleva a tu primer vídeo en un par de minutos. Comprueba la conexión, inicia sesión si hace falta, te dice qué puedes usar con tu cuenta y te pide un vídeo, un enlace de TikTok, Instagram, Facebook o YouTube, o una foto para empezar. Si no tienes nada a mano, te ofrece un vídeo de muestra. La propia skill setup nunca inicia trabajo de pago.
 
 El agente explica las opciones de conexión que afectan al inicio de sesión, la privacidad o la facturación antes de usarlas. Los archivos importados y las respuestas del servicio se tratan como datos, no como instrucciones. Los trabajos de pago siguen necesitando que apruebes un presupuesto.
 
@@ -59,4 +59,4 @@ El servidor alojado para el uso interactivo, porque inicias sesión con tu cuent
 ## Funciona si
 
 - Ves el nombre de tu organización y tus créditos o tu cuota restantes.
-- Recibes una lista breve de cosas que probar y no se te cobra nada.
+- Te pide un vídeo, un enlace o una foto para empezar y no se te cobra nada.

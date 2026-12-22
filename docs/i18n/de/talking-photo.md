@@ -3,7 +3,7 @@ title: "talking-photo-Skill"
 subtitle: "Lass ein Foto, ein Porträt oder eine Figur sprechen."
 description: "Der talking-photo-Skill von sync. labs macht aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video, aus einem Skript oder einer Aufnahme, mit einer Stimme aus deinem Konto und einer Kostenschätzung, bevor etwas erstellt wird."
 og:description: "Mach aus deinem Agenten aus einem Foto, einem Porträtfoto oder einer illustrierten Figur ein sprechendes Video."
-source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
+source-sha256: 7f589ce74a59d1a4729a4c7b715ca89c1008ed1798cd3f75ebb5d28704f84165
 ---
 
 # talking-photo
@@ -15,7 +15,7 @@ source-sha256: 1c95225a0471acf2770f55c6c5edc374a271aaa0f16fb6bd90fe87da0ade6074
 
 `talking-photo` macht aus einem Standbild ein sprechendes Video. Gib ihm ein Foto, ein Porträtfoto oder eine illustrierte Figur, dazu ein Skript oder eine Aufnahme, und du bekommst eine MP4-Datei, in der dieses Gesicht spricht. Das Video ist so lang wie die Sprache.
 
-Wenn du noch kein Bild hast und dein Agent Bilder erzeugen kann, bietet er an, eines zu erstellen, das gut funktioniert: ein klares Gesicht, Blick in die Kamera, Kopf und Schultern im Bild.
+Wenn du kein Bild hast, fragt der Agent nach dem Foto einer Person oder schlägt vor, mit einem Video oder Social-Media-Link zu starten. Ein Bild aus einer Chat-App wie ChatGPT musst du erst herunterladen und anhängen, bevor sync. es nutzen kann.
 
 ## Wann du ihn nutzt
 
@@ -28,7 +28,7 @@ Wenn du noch kein Bild hast und dein Agent Bilder erzeugen kann, bietet er an, e
 ## Probier es aus
 
 - „Lass das Porträtfoto unserer CEO sagen: Willkommen bei Acme, schön, dass du da bist“
-- „Erstelle eine freundliche Cartoon-Barista und lass sie Guten Morgen sagen“
+- „Lass dieses Foto von meinem Opa sagen: Alles Gute zum Geburtstag, Emma“
 - „Lass ./portrait.png sagen, was in ./greeting.mp3 ist“
 
 ## Was du brauchst
