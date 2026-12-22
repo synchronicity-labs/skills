@@ -2990,6 +2990,12 @@
       },
       "additionalProperties": false
      },
+     "cloningStrength": {
+      "description": "How closely the dubbed voice follows the original speaker, from 1 to 10. Omit it for the default of 7 unless the user asks about the voice or accent. Lower keeps less of the original voice and accent; higher sounds more like the speaker, and their accent may carry over.",
+      "maximum": 10,
+      "minimum": 1,
+      "type": "integer"
+     },
      "idempotencyKey": {
       "type": "string",
       "pattern": "^[A-Za-z0-9._~-]{1,128}$",
@@ -3476,6 +3482,12 @@
      "sourceLang": {
       "description": "Optional; the source language is detected.",
       "type": "string"
+     },
+     "cloningStrength": {
+      "description": "How closely the dubbed voice follows the original speaker, from 1 to 10. Omit it for the default of 7 unless the user asks about the voice or accent. Lower keeps less of the original voice and accent; higher sounds more like the speaker, and their accent may carry over.",
+      "maximum": 10,
+      "minimum": 1,
+      "type": "integer"
      },
      "idempotencyKey": {
       "type": "string",
